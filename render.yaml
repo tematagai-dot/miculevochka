@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: miculevochka
+    runtime: docker
+    plan: free
+    rootDir: miculevochka-app
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: ADMIN_LOGIN
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
