@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-07",
+  "checks": [
+    {
+      "name": "320 quote",
+      "ok": true,
+      "details": "calculated"
+    },
+    {
+      "name": "320 no overflow",
+      "ok": true,
+      "details": 320
+    },
+    {
+      "name": "320 all services",
+      "ok": true,
+      "details": 3
+    },
+    {
+      "name": "320 errors shown",
+      "ok": true,
+      "details": "required name"
+    },
+    {
+      "name": "390 quote",
+      "ok": true,
+      "details": "calculated"
+    },
+    {
+      "name": "390 no overflow",
+      "ok": true,
+      "details": 390
+    },
+    {
+      "name": "390 all services",
+      "ok": true,
+      "details": 3
+    },
+    {
+      "name": "390 errors shown",
+      "ok": true,
+      "details": "required name"
+    },
+    {
+      "name": "768 quote",
+      "ok": true,
+      "details": "calculated"
+    },
+    {
+      "name": "768 no overflow",
+      "ok": true,
+      "details": 768
+    },
+    {
+      "name": "768 all services",
+      "ok": true,
+      "details": 3
+    },
+    {
+      "name": "768 errors shown",
+      "ok": true,
+      "details": "required name"
+    },
+    {
+      "name": "1280 quote",
+      "ok": true,
+      "details": "calculated"
+    },
+    {
+      "name": "1280 no overflow",
+      "ok": true,
+      "details": 1280
+    },
+    {
+      "name": "1280 all services",
+      "ok": true,
+      "details": 3
+    },
+    {
+      "name": "1280 errors shown",
+      "ok": true,
+      "details": "required name"
+    },
+    {
+      "name": "request persisted",
+      "ok": true,
+      "details": "reference"
+    },
+    {
+      "name": "admin sees request",
+      "ok": true,
+      "details": "created by guest"
+    },
+    {
+      "name": "admin confirms",
+      "ok": true,
+      "details": "state"
+    },
+    {
+      "name": "admin mobile no overflow",
+      "ok": true,
+      "details": "390"
+    },
+    {
+      "name": "landing opens form",
+      "ok": true,
+      "details": "http://127.0.0.1:57678/booking"
+    }
+  ],
+  "errors": []
+}

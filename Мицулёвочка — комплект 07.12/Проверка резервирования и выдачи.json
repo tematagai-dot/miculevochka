@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "checks": [
+    {
+      "name": "gzip body matches HTML",
+      "ok": true
+    },
+    {
+      "name": "HTML no-cache",
+      "ok": true
+    },
+    {
+      "name": "ETag returns empty 304",
+      "ok": true
+    },
+    {
+      "name": "hashed asset immutable cache",
+      "ok": true
+    },
+    {
+      "name": "backup includes committed request from active WAL database",
+      "ok": true
+    },
+    {
+      "name": "restored database integrity",
+      "ok": true
+    }
+  ],
+  "htmlBytes": 48353,
+  "gzipBytes": 11673
+}
